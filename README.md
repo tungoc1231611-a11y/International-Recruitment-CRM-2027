@@ -46,5 +46,5 @@ I built this Excel project to practice organizing international student recruitm
 **DASHBOARD PREVIEW**
 ![International Recruitment Dashboard](image.png) 
 
-**EXCEL WORKBOOK**
-[View Project](International%20Recruitment%20CRM%202027.xlsx)
+**EXCEL PROJECT**
+[Download Excel Project](International%20Recruitment%20CRM%202027.xlsx)
